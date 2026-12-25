@@ -3,7 +3,7 @@ module github.com/okamyuji/awase-go-htmx
 go 1.27.0
 
 require (
-	golang.org/x/crypto v0.61.0
+	golang.org/x/crypto v0.62.0
 	modernc.org/sqlite v1.64.0
 )
 
